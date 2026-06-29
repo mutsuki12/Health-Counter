@@ -1,0 +1,18 @@
+{
+  "name": "健康ログ",
+  "short_name": "健康ログ",
+  "description": "プライベートな健康記録アプリ",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='80' fill='%230f172a'/><rect x='140' y='100' width='232' height='312' rx='20' fill='%231e293b' stroke='%23334155' stroke-width='8'/><rect x='196' y='76' width='120' height='48' rx='12' fill='%230ea5e9'/><rect x='172' y='200' width='168' height='12' rx='6' fill='%2338bdf8'/><rect x='172' y='236' width='140' height='12' rx='6' fill='%23334155'/><rect x='172' y='272' width='154' height='12' rx='6' fill='%23334155'/><rect x='172' y='308' width='120' height='12' rx='6' fill='%23334155'/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
